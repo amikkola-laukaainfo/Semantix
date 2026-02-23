@@ -1,0 +1,5 @@
+{
+  "name": "Semanttinen Ontologian Graafigenerator",
+  "description": "Analysoi tekstiaineistoja, luo semanttisia ontologioita ja visualisoi ne interaktiivisina graafeina.",
+  "requestFramePermissions": []
+}
